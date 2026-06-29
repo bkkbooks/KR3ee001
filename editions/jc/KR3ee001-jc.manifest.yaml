@@ -1,0 +1,204 @@
+canonical_identifier: bkk:krp/KR3ee001/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ee001/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 奇經八脈考
+  identifiers:
+    krp: KR3ee001
+  tags:
+    kr-categories: KR3ee
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ee001.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ee001_000-jc.yaml, hash: 'sha256:09c8fe6cd7ef63d63e7d4b78fb21de3358b63d79633d65e54a4cd1fba94d3cfb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ee001_000-jc.markers.yaml, hash: 'sha256:c239cbeee7648cf60dc7a1183611e725c12defb9267103372415d06de49ba93d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 277
+  label: 奇經八脈總說
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d3.h1s1
+    span:
+    - body
+    - 277
+    - 600
+  label: 八脈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d4.h1s1
+    span:
+    - body
+    - 600
+    - 775
+  label: 陰維脈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d5.h1s1
+    span:
+    - body
+    - 775
+    - 1105
+  label: 陽維脈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d6.h1s1
+    span:
+    - body
+    - 1105
+    - 2465
+  label: 二維為病
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d7.h1s1
+    span:
+    - body
+    - 2465
+    - 3011
+  label: 陰蹺脈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d8.h1s1
+    span:
+    - body
+    - 3011
+    - 3421
+  label: 陽蹺脈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d9.h1s1
+    span:
+    - body
+    - 3421
+    - 4996
+  label: 二蹺為病
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d10.h1s1
+    span:
+    - body
+    - 4996
+    - 5941
+  label: 衝脈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d11.h1s1
+    span:
+    - body
+    - 5941
+    - 7516
+  label: 衝脈為病
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d12.h1s1
+    span:
+    - body
+    - 7516
+    - 7953
+  label: 任脈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d13.h1s1
+    span:
+    - body
+    - 7953
+    - 8114
+  label: 任脈為病
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d14.h1s1
+    span:
+    - body
+    - 8114
+    - 9208
+  label: 督脈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d15.h1s1
+    span:
+    - body
+    - 9208
+    - 9589
+  label: 督脈為病
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d16.h1s1
+    span:
+    - body
+    - 9589
+    - 9750
+  label: 帶脈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d17.h1s1
+    span:
+    - body
+    - 9750
+    - 10690
+  label: 帶脈為病
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d18.h1s1
+    span:
+    - body
+    - 10690
+    - 11591
+  label: 氣口九道脈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ee001_jc_000-d19.h1s1
+    span:
+    - body
+    - 11591
+    - 12145
+  label: 釋音
+  type: section
+  level: 1
+hash: sha256:a161f93035cdef7f2d932f64c425c0dea67ebcc41ccbec054bd9c8852f7ee9d1
